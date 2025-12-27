@@ -1,0 +1,210 @@
+<!-- Decorative BG (replace src paths with your assets). If your files have spaces, rename to `assets-1.png`, `assets-2.png`. -->
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full bg-white z-50 shadow-md">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between gap-3">
+      <a routerLink="/" class="inline-flex items-center gap-3">
+        <img src="logo.svg" alt="LogiRev" class="h-7 w-auto" />
+        <span class="sr-only">LogiRev</span>
+      </a>
+      <!-- Desktop menu -->
+      <nav class="hidden md:flex items-center gap-8 text-md font-semibold text-slate-600">
+        <a class="hover:text-slate-900" href="#overview">Overview</a>
+        <!-- <a class="hover:text-slate-900" href="#edge">Your Edge</a>
+        <a class="hover:text-slate-900" href="#pitfalls">Trader Pitfalls</a> -->
+        <a class="hover:text-slate-900" href="#secret">Our Secret Sauce</a>
+        <a class="hover:text-slate-900" routerLink="/our-team">Our Team</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://calendly.com/siddhesh-kand/30min" target="_blank"
+          class="bg-primary hover:bg-primary-dark transition-colors text-white font-outfit text-md px-5 py-3 rounded-full whitespace-nowrap">
+          Schedule Call
+        </a>
+        <button (click)="toggleMobileNav()" id="menuBtn"
+          class="md:hidden inline-flex h-9 w-9 items-center justify-center rounded-lg ring-1 ring-slate-300">
+          <span class="sr-only">Open menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="h-5 w-5">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileNav" class="md:hidden border-t border-slate-200 py-3 text-md font-semibold text-slate-600"
+      [ngClass]="{'hidden': !mobileNavOpen, 'block': mobileNavOpen}">
+      <div class="grid gap-2">
+        <a class="px-1 py-1 hover:text-slate-900" href="#overview" (click)="toggleMobileNav()">Overview</a>
+        <!-- <a class="px-1 py-1 hover:text-slate-900" href="#edge">Your Edge</a>
+        <a class="px-1 py-1 hover:text-slate-900" href="#pitfalls">Trader Pitfalls</a> -->
+        <a class="px-1 py-1 hover:text-slate-900" href="#secret" (click)="toggleMobileNav()">Our Secret Sauce</a>
+        <a class="px-1 py-1 hover:text-slate-900" routerLink="/our-team" (click)="toggleMobileNav()">Our Team</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<router-outlet></router-outlet>
+
+
+<!-- Footer Section -->
+<footer class="relative bg-[#0052BB] px-5 py-12 sm:px-10 sm:py-16 lg:px-52 lg:pt-[72px] lg:pb-12 overflow-hidden">
+  <!-- Background Decorative SVGs -->
+  <svg class="absolute hidden lg:block"
+    style="width:126px;height:137px;right:calc(50% - 560px - 46px);top:55px;fill:#748EFF" viewBox="0 0 141 100"
+    fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M64.8291 96.3588L26.573 92.4933L17.8876 50.3211L0.0108293 46.4863L22.3178 112.252L70.6714 141.745L99.0425 113.569L103.373 65.4548L138.973 75.5721L140.963 43.7518L79.3036 0.70655C68.7396 3.65992 46.3193 10.3127 41.1506 13.2969C35.9819 16.281 42.9252 32.1956 47.0429 39.7798L64.8291 96.3588Z"
+      fill="#748EFF" />
+  </svg>
+  <svg class="absolute hidden lg:block" style="width:126px;height:137px;left:calc(50% - 335px);top:-99px;fill:#74A9FF"
+    viewBox="0 0 126 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M88.5466 -20.3672L106.291 13.7443L75.7873 44.1322L82.383 61.1846L125.148 6.46834L123.298 -50.1401L84.1778 -58.4151L41.568 -35.6535L30.5075 -70.9723L2.80632 -55.1882L0.620047 19.9785C8.88251 27.1933 26.7399 42.2943 32.0696 44.9803C37.3993 47.6664 46.9007 33.1334 50.9852 25.5312L88.5466 -20.3672Z"
+      fill="#74A9FF" />
+  </svg>
+  <svg class="absolute hidden lg:block" style="width:404px;height:210px;left:114px;top:-56px;fill:#0F359D"
+    viewBox="0 0 387 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M0.528019 173.93L208.415 152.186L384.397 154.533L372.022 108.348L386.904 51.4063L191.96 -11.4764L259.094 44.786L0.528019 173.93Z"
+      fill="#0F359D" />
+  </svg>
+  <svg class="absolute hidden lg:block" style="width:261px;height:405px;right:31px;top:-79px;fill:#0F359D"
+    viewBox="0 0 398 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M256.173 -1.24534L134.846 82.3471L0.382165 130.779L80.2584 176.895L156.325 242.48L397.524 253.702L261.504 212.596L256.173 -1.24534Z"
+      fill="#0F359D" />
+  </svg>
+  <svg class="absolute hidden lg:block" style="width:97px;height:121px;left:-23px;top:-26px;fill:#6EAEFF"
+    viewBox="0 0 74 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M47 -19.5L6 -26L-3.5 18.5L-23 25L-13.5 95.5L41.5 72.5L53.5 36L74 25L47 -19.5Z" fill="#6EAEFF" />
+  </svg>
+  <svg class="absolute hidden lg:block" style="width:97px;height:121px;right:68px;top:-48px;fill:#FFF"
+    viewBox="0 0 29 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M70 -41.5L29 -48L19.5 -3.5L0 3L9.5 73.5L64.5 50.5L76.5 14L97 3L70 -41.5Z" fill="white" />
+  </svg>
+
+  <!-- Mobile background SVGs -->
+  <svg class="absolute lg:hidden" style="width:126px;height:137px;right:-38px;top:154px;fill:#748EFF"
+    viewBox="0 0 58 142" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M65.6519 96.3588L27.3957 92.4933L18.7104 50.3211L0.833583 46.4863L23.1406 112.252L71.4942 141.745L99.8652 113.569L104.195 65.4548L139.796 75.5721L141.786 43.7518L80.1264 0.70655C69.5623 3.65992 47.1421 10.3127 41.9733 13.2969C36.8046 16.281 43.7479 32.1956 47.8656 39.7798L65.6519 96.3588Z"
+      fill="#748EFF" />
+  </svg>
+
+  <!-- Backdrop blur overlay -->
+  <div class="absolute inset-0 bg-white/[0.01] backdrop-blur-[48px]"></div>
+
+  <!-- Footer Content -->
+  <div class="relative z-10 flex flex-col gap-6 lg:gap-6">
+    <!-- Top Section: Logo + Navigation -->
+    <div class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-8">
+      <!-- Logo and Tagline -->
+      <div class="flex flex-col items-center lg:items-start gap-6 lg:gap-8">
+        <!-- Logo -->
+        <svg class="w-[202px] h-[75px]" viewBox="0 0 202 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M2.65431 0C4.12024 0 5.30861 1.18835 5.30861 2.65425V14.5984C5.30861 17.5302 7.68536 19.9069 10.6172 19.9069H22.5616C24.0275 19.9069 25.2159 21.0953 25.2159 22.5612C25.2159 24.0271 24.0275 25.2154 22.5616 25.2154H10.6172C4.7535 25.2154 0 20.462 0 14.5984V2.65425C0 1.18835 1.18837 0 2.65431 0Z"
+            fill="white" />
+          <path
+            d="M22.5616 28.4014C24.0275 28.4014 25.2159 29.5897 25.2159 31.0556C25.2159 32.5215 24.0275 33.7099 22.5616 33.7099H10.6172C7.68536 33.7099 5.30861 36.0866 5.30861 39.0184V40.3455C5.30861 41.8114 4.12024 42.9998 2.65431 42.9998C1.18837 42.9998 0 41.8114 0 40.3455V39.0184C6.84032e-08 33.1548 4.7535 28.4014 10.6172 28.4014H22.5616Z"
+            fill="white" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M79.7413 17.0698C80.862 17.0698 81.8596 17.2826 82.7337 17.7084C83.2104 17.9229 83.636 18.1887 84.0114 18.5046V17.406H89.0545V32.7708C89.0545 34.4518 88.6622 35.9087 87.8778 37.1415C87.0933 38.3742 86.0173 39.3381 84.65 40.033C83.2828 40.7278 81.7249 41.0753 79.9767 41.0753C78.1836 41.0752 76.6034 40.7612 75.2362 40.1336C73.8914 39.5284 72.8268 38.6655 72.0423 37.5448L75.2027 34.3844C75.7854 35.0792 76.4353 35.6061 77.1525 35.9647C77.8922 36.3234 78.7776 36.5028 79.8087 36.5028C81.0863 36.5028 82.0835 36.1887 82.8008 35.5611C83.5404 34.9335 83.9104 34.0483 83.9104 32.9052V31.8725C83.5602 32.1526 83.1682 32.3962 82.7337 32.6025C81.8372 33.0284 80.8396 33.2415 79.7413 33.2415C78.2396 33.2415 76.9059 32.8829 75.7404 32.1657C74.575 31.4485 73.6561 30.4733 72.9837 29.2406C72.3113 28.0079 71.9749 26.6406 71.9749 25.1389C71.9749 23.6147 72.3113 22.2474 72.9837 21.0371C73.6561 19.8043 74.5749 18.8404 75.7404 18.1456C76.9059 17.4283 78.2396 17.0698 79.7413 17.0698ZM80.7165 21.5749C80.0217 21.5749 79.4052 21.7318 78.8673 22.0455C78.3294 22.3593 77.9146 22.7852 77.6232 23.3232C77.3318 23.8611 77.1863 24.4664 77.1863 25.1389C77.1864 25.7664 77.3318 26.3604 77.6232 26.9207C77.9146 27.4586 78.3182 27.8846 78.8338 28.1983C79.3717 28.5121 79.9993 28.669 80.7165 28.669C81.4337 28.669 82.05 28.5121 82.5654 28.1983C83.1034 27.8846 83.507 27.4698 83.776 26.9543C84.0674 26.4164 84.2131 25.8112 84.2132 25.1389C84.2132 24.4664 84.0674 23.8611 83.776 23.3232C83.507 22.7852 83.1034 22.3593 82.5654 22.0455C82.05 21.7318 81.4337 21.5749 80.7165 21.5749Z"
+            fill="white" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M61.5467 17.0359C63.2501 17.0359 64.7743 17.4059 66.1191 18.1456C67.464 18.8852 68.5286 19.9051 69.3131 21.2051C70.0976 22.4827 70.4898 23.9284 70.4898 25.5422C70.4898 27.156 70.0975 28.6128 69.3131 29.9128C68.5286 31.2128 67.464 32.2441 66.1191 33.0062C64.7743 33.7458 63.2501 34.1155 61.5467 34.1155C59.8657 34.1155 58.3415 33.7458 56.9742 33.0062C55.6294 32.2441 54.5648 31.2128 53.7803 29.9128C52.9958 28.6128 52.6036 27.156 52.6036 25.5422C52.6036 23.9284 52.9958 22.4827 53.7803 21.2051C54.5648 19.9275 55.6294 18.9188 56.9742 18.1791C58.3191 17.4171 59.8432 17.0359 61.5467 17.0359ZM61.5467 21.7093C60.8295 21.7093 60.1907 21.8776 59.6304 22.2138C59.07 22.5276 58.6327 22.9758 58.3189 23.5585C58.0052 24.1412 57.8482 24.8137 57.8482 25.5757C57.8482 26.3154 58.0051 26.988 58.3189 27.5932C58.6327 28.176 59.0701 28.6353 59.6304 28.9715C60.1907 29.2852 60.8295 29.4421 61.5467 29.4421C62.2863 29.4421 62.9365 29.2852 63.4968 28.9715C64.057 28.6353 64.4828 28.1759 64.7741 27.5932C65.0879 26.988 65.2451 26.3043 65.2451 25.5422C65.2451 24.7801 65.0879 24.1189 64.7741 23.5585C64.4604 22.9758 64.0233 22.5276 63.463 22.2138C62.925 21.8776 62.2863 21.7093 61.5467 21.7093Z"
+            fill="white" />
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M123.039 17.0359C124.653 17.0359 126.076 17.3834 127.309 18.0782C128.542 18.773 129.506 19.7369 130.2 20.9697C130.918 22.2025 131.276 23.6146 131.276 25.2059C131.276 25.4973 131.254 25.8111 131.209 26.1473C131.186 26.4611 131.13 26.8311 131.041 27.257L119.328 27.2848C119.403 27.5483 119.497 27.7969 119.61 28.0301C119.968 28.7025 120.461 29.2294 121.089 29.6104C121.739 29.969 122.501 30.1482 123.375 30.1482C124.182 30.1482 124.911 30.0138 125.561 29.7449C126.211 29.4535 126.782 29.0276 127.275 28.4672L130.099 31.2914C129.293 32.2327 128.318 32.9388 127.174 33.4095C126.031 33.8802 124.776 34.1155 123.409 34.1155C121.638 34.1155 120.058 33.7569 118.668 33.0397C117.301 32.3 116.225 31.2802 115.441 29.9802C114.656 28.6802 114.264 27.2119 114.264 25.5757C114.264 23.9395 114.645 22.4826 115.407 21.2051C116.192 19.9051 117.245 18.8852 118.568 18.1456C119.89 17.406 121.381 17.0359 123.039 17.0359ZM123.073 20.9697C122.266 20.9697 121.56 21.1603 120.955 21.5413C120.372 21.8999 119.912 22.4154 119.576 23.0878C119.479 23.2958 119.397 23.5176 119.33 23.7534L126.472 23.7334C126.402 23.4216 126.312 23.139 126.199 22.886C125.931 22.2585 125.527 21.7877 124.989 21.4739C124.473 21.1378 123.835 20.9697 123.073 20.9697Z"
+            fill="white" />
+          <path d="M40.845 29.1059H51.3685V33.7457H35.5665V10.0094H40.845V29.1059Z" fill="white" />
+          <path d="M97.829 33.7457H92.685V17.406H97.829V33.7457Z" fill="white" />
+          <path
+            d="M110.798 17.0698C111.583 17.0698 112.266 17.193 112.849 17.4395C113.454 17.6637 113.981 18.0223 114.429 18.5154L111.37 22.3818C111.146 22.1352 110.865 21.9447 110.529 21.8102C110.193 21.6758 109.812 21.6084 109.386 21.6084C108.534 21.6084 107.851 21.8774 107.335 22.4153C106.842 22.9308 106.596 23.7154 106.595 24.7688V33.7457H101.451V17.406H106.595V18.6498C107.604 17.5964 109.005 17.0698 110.798 17.0698Z"
+            fill="white" />
+          <path
+            d="M140.759 27.5208L144.255 17.406H149.702L142.776 33.7457H138.64L131.715 17.406H137.262L140.759 27.5208Z"
+            fill="white" />
+          <path
+            d="M95.2738 9.50488C96.0807 9.50488 96.7419 9.7739 97.2574 10.3118C97.7729 10.8497 98.0308 11.5222 98.0308 12.329C98.0308 13.1135 97.773 13.7862 97.2574 14.3465C96.7419 14.8844 96.0806 15.1532 95.2738 15.1532C94.4669 15.1532 93.7945 14.8844 93.2566 14.3465C92.7411 13.7862 92.4832 13.1135 92.4832 12.329C92.4832 11.5222 92.7411 10.8497 93.2566 10.3118C93.7945 9.77392 94.4669 9.50489 95.2738 9.50488Z"
+            fill="white" />
+          <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Outfit" font-size="16"
+            font-weight="500" letter-spacing="0em">
+            <tspan x="0" y="70.92">Outsmart, Outlast, Outtrade</tspan>
+          </text>
+        </svg>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="flex flex-col lg:flex-row items-center gap-5 lg:gap-12">
+        <a href="#overview"
+          class="text-white font-outfit text-md font-normal hover:text-blue-text transition-colors">Overview</a>
+        <!-- <a href="#your-edge"
+            class="text-white font-outfit text-md font-normal hover:text-blue-text transition-colors">Your Edge</a>
+          <a href="#trader-pitfalls"
+            class="text-white font-outfit text-md font-normal hover:text-blue-text transition-colors">Trader
+            Pitfalls</a> -->
+        <a href="#secret" class="text-white font-outfit text-md font-normal hover:text-blue-text transition-colors">Our
+          Secret
+          Sauce</a>
+        <a routerLink="/policies"
+          class="text-white font-outfit text-md font-normal hover:text-blue-text transition-colors">
+          Policies</a>
+      </nav>
+    </div>
+
+    <!-- Divider -->
+    <div class="h-[2px] w-full bg-blue-divider rounded-full"></div>
+
+    <!-- Bottom Section: Copyright + Social Icons -->
+    <div class="flex flex-col lg:flex-row lg:justify-between lg:items-start gap-8 lg:gap-0">
+      <!-- Copyright Text -->
+      <div class="flex flex-col items-center lg:items-start gap-1 max-w-full lg:max-w-[496px]">
+        <p class="text-blue-text font-outfit text-xs font-normal text-center lg:text-left text-[#CAE1FF]">
+          © Logirev 2025. All Rights Reserved.
+        </p>
+        <p class="text-blue-text font-outfit text-xs font-normal text-center lg:text-left text-[#CAE1FF]">
+          Logirev provides software solutions and does not offer financial or trading advice.
+        </p>
+      </div>
+
+      <!-- Social Media Icons -->
+      <div class="flex items-center justify-center gap-6">
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/company/logi-rev/" target="_blank" class="text-blue-text hover:text-white transition-colors text-[#CAE1FF]"
+          aria-label="LinkedIn">
+          <img src="https://api.builder.io/api/v1/image/assets/TEMP/d7df11d240540e4d98ef197ed083e6872f8539ac?width=48"
+            class="w-6 h-6" alt="LinkedIn" />
+        </a>
+
+        <!-- X (Twitter) -->
+        <a href="https://x.com/logiRev" target="_blank" class="text-blue-text hover:text-white transition-colors text-[#CAE1FF]"
+          aria-label="X (Twitter)">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M3.32162 2.87988L10.1457 12.8286L2.98975 21.1199H4.51506L10.8216 13.813L15.8335 21.1199H20.6401L13.4991 10.7099L20.2576 2.87988H18.7332L12.8241 9.72551L8.12818 2.87988H3.32162Z"
+              fill="currentColor" />
+          </svg>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@logi_Rev" target="_blank" class="text-blue-text hover:text-white transition-colors text-[#CAE1FF]"
+          aria-label="YouTube">
+          <img src="https://api.builder.io/api/v1/image/assets/TEMP/7d61d57abcfcebfde06d08d097dedaece02b638b?width=48"
+            class="w-6 h-6" alt="YouTube" />
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/logi_rev?" target="_blank" class="text-blue-text hover:text-white transition-colors text-[#CAE1FF]"
+          aria-label="Instagram">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.18C2 19.83 4.17 22 7.81 22H16.18C19.82 22 21.99 19.83 21.99 16.19V7.81C22 4.17 19.83 2 16.19 2ZM12 15.88C9.86 15.88 8.12 14.14 8.12 12C8.12 9.86 9.86 8.12 12 8.12C14.14 8.12 15.88 9.86 15.88 12C15.88 14.14 14.14 15.88 12 15.88ZM17.92 6.88C17.87 7 17.8 7.11 17.71 7.21C17.61 7.3 17.5 7.37 17.38 7.42C17.26 7.47 17.13 7.5 17 7.5C16.73 7.5 16.48 7.4 16.29 7.21C16.2 7.11 16.13 7 16.08 6.88C16.03 6.76 16 6.63 16 6.5C16 6.37 16.03 6.24 16.08 6.12C16.13 5.99 16.2 5.89 16.29 5.79C16.52 5.56 16.87 5.45 17.19 5.52C17.26 5.53 17.32 5.55 17.38 5.58C17.44 5.6 17.5 5.63 17.56 5.67C17.61 5.7 17.66 5.75 17.71 5.79C17.8 5.89 17.87 5.99 17.92 6.12C17.97 6.24 18 6.37 18 6.5C18 6.63 17.97 6.76 17.92 6.88Z"
+              fill="currentColor" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
